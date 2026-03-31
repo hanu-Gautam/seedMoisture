@@ -1,0 +1,12 @@
+fastapi==0.135.2
+uvicorn==0.42.0
+streamlit==1.55.0
+scikit-learn==1.7.2
+joblib==1.5.2
+numpy==2.3.2
+pandas==2.3.2
+matplotlib==3.10.6
+seaborn==0.13.2
+plotly==6.6.0
+pydantic==2.12.5
+requests==2.32.5
